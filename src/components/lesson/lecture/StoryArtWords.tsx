@@ -1242,5 +1242,9 @@ export const WORD_PICTURE: Record<string, string> = {
   "multinational corporation": "share_nodes", "marketing campaign": "upgrade", consultant: "discuss",
   "senior executive": "user_icon", effective: "check_bubble", efficient: "gear", "make someone redundant": "fail_x",
   "on leave": "suitcase", strike: "angry", headhunt: "star",
+  // Week 3 Day 6: Living with artificial intelligence
+  accomplishment: "star", restriction: "lock_key", tackle: "wrench", coexistence: "same_houses", specify: "checklist", align: "ruler",
+  amplify: "signal", steer: "roadmap", autonomy: "user_icon", sacrifice: "scales", "take for granted": "drop", "far-fetched": "qmark",
+  input: "discuss", deprive: "trash", "set aside": "backup_box", "self-interest": "coin",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
