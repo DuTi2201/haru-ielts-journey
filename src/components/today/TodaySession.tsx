@@ -144,7 +144,7 @@ export function TodaySession({ tasks, signedIn }: { tasks: TodayPlanTask[]; sign
               <span className={cn("min-w-0 flex-1", s.done && "opacity-60")}>
                 <span
                   className={cn(
-                    "block truncate text-[14.5px] font-semibold",
+                    "line-clamp-2 text-[14.5px] font-semibold leading-snug",
                     s.done && "line-through decoration-2",
                   )}
                 >

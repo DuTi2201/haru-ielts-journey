@@ -391,7 +391,14 @@ function TodayScreen() {
       )}
 
       {!showAnonymous && !showLoading && !showError && plan && (
-        <div className="lg:grid lg:grid-cols-[440px_minmax(0,1fr)] lg:items-start lg:gap-10">
+        <div
+          className={cn(
+            // with nothing to list beside the castle, the one column is centred (over the tab bar), not left with an empty half
+            more.length === 0 && extras.length === 0
+              ? "lg:mx-auto lg:max-w-[440px]"
+              : "lg:grid lg:grid-cols-[440px_minmax(0,1fr)] lg:items-start lg:gap-10",
+          )}
+        >
           <div className="lg:sticky lg:top-8">
             <Rise>
               {plan.journey ? (
