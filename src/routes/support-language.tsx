@@ -140,6 +140,19 @@ function AuthForm({ onDone }: { onDone: () => void }) {
         >
           {submitting ? "Đang xử lý..." : mode === "login" ? "Đăng nhập" : "Tạo tài khoản"}
         </button>
+        <p className="text-center text-xs text-muted-foreground">
+          {mode === "login" ? "Chưa có tài khoản?" : "Đã có tài khoản?"}{" "}
+          <button
+            type="button"
+            onClick={() => {
+              setMode(mode === "login" ? "signup" : "login");
+              setError(null);
+            }}
+            className="font-semibold text-blue underline-offset-2 hover:underline"
+          >
+            {mode === "login" ? "Tạo tài khoản" : "Đăng nhập"}
+          </button>
+        </p>
       </form>
     </div>
   );
