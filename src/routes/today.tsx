@@ -1,5 +1,6 @@
 import { Link, createFileRoute } from "@tanstack/react-router";
 import { TodaySession } from "@/components/today/TodaySession";
+import { WeekPath } from "@/components/today/WeekPath";
 import { SESSION_KINDS } from "@/lib/today-session";
 import { useQuery } from "@tanstack/react-query";
 import { useEffect, useState, type ReactNode } from "react";
@@ -391,14 +392,7 @@ function TodayScreen() {
       )}
 
       {!showAnonymous && !showLoading && !showError && plan && (
-        <div
-          className={cn(
-            // with nothing to list beside the castle, the one column is centred (over the tab bar), not left with an empty half
-            more.length === 0 && extras.length === 0
-              ? "lg:mx-auto lg:max-w-[440px]"
-              : "lg:grid lg:grid-cols-[440px_minmax(0,1fr)] lg:items-start lg:gap-10",
-          )}
-        >
+        <div className="lg:grid lg:grid-cols-[440px_minmax(0,1fr)] lg:items-start lg:gap-10">
           <div className="lg:sticky lg:top-8">
             <Rise>
               {plan.journey ? (
@@ -534,6 +528,9 @@ function TodayScreen() {
           </div>
 
           <section aria-labelledby="plan-title" className="mt-8 lg:mt-0">
+            <Rise i={1}>
+              <WeekPath className="mb-8" />
+            </Rise>
             {more.length > 0 && (
               <Rise i={2}>
                 <h2 id="plan-title" className="text-[17px] font-bold">

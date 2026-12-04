@@ -100,7 +100,20 @@ export function TodaySession({ tasks, signedIn }: { tasks: TodayPlanTask[]; sign
       icon: MessagesSquare,
     });
   const shown = steps.slice(0, 3);
-  if (shown.length === 0) return null;
+  if (shown.length === 0)
+    return (
+      <section className="rounded-[22px] border border-white/15 bg-[oklch(0.18_0.03_285/0.72)] p-4 text-[oklch(0.97_0.01_285)] shadow-elev-2 backdrop-blur-md">
+        <h2 className="text-[17px] font-bold">Buổi hôm nay</h2>
+        <p className="mt-1 text-[13px] font-medium opacity-80">Chưa có bài nào được xếp cho hôm nay. Chọn một bài trong lộ trình để bắt đầu.</p>
+        <Link
+          to="/lesson"
+          onClick={() => tap()}
+          className="mt-3 flex min-h-12 w-full items-center justify-center gap-1.5 rounded-[16px] bg-blue text-sm font-bold text-primary-foreground shadow-elev-2 active:scale-[0.97]"
+        >
+          <BookOpen size={16} aria-hidden="true" /> Mở lộ trình
+        </Link>
+      </section>
+    );
   const next = shown.find((s) => !s.done);
   const minutes = shown.filter((s) => !s.done).reduce((n, s) => n + s.minutes, 0);
 
