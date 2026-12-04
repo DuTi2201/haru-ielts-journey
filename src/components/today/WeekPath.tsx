@@ -15,7 +15,7 @@ type Day = { lesson: LessonSummaryOut; week: number; day: number; name: string }
 
 function parse(l: LessonSummaryOut): Day | null {
   const m = DAY_RE.exec(l.title);
-  return m ? { lesson: l, week: Number(m[1]), day: Number(m[2]), name: m[3] } : null;
+  return m ? { lesson: l, week: Number(m[1]), day: Number(m[2]), name: m[3] ?? l.title } : null;
 }
 
 function isDone(l: LessonSummaryOut): boolean {
@@ -28,8 +28,8 @@ function isDone(l: LessonSummaryOut): boolean {
 export function WeekPath({ className }: { className?: string }) {
   const q = useQuery({ queryKey: ["lessons"], queryFn: listLessons, staleTime: 5 * 60_000 });
   const days = (q.data ?? []).map(parse).filter((d): d is Day => d !== null);
-  if (days.length === 0) return null;
   const next = days.find((d) => d.lesson.is_next) ?? days.find((d) => !isDone(d.lesson)) ?? days[0];
+  if (!next) return null;
   const week = days.filter((d) => d.week === next.week).sort((a, b) => a.day - b.day);
   const doneCount = week.filter((d) => isDone(d.lesson)).length;
   const weeks = Math.max(...days.map((d) => d.week));
