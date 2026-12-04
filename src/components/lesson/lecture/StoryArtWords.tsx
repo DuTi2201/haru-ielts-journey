@@ -1251,7 +1251,7 @@ export const WORD_PICTURE: Record<string, string> = {
   demanding: "battery", supervisor: "magnifier", responsibility: "shield", portion: "cup", procedure: "roadmap", stock: "backup_box",
   delivery: "car", straightforward: "ruler",
   // Week 4 Day 1: a and an (travel words)
-  board: "upload", delay: "clock", cancel: "fail_x", rent: "coin", overtake: "shift_arrow",
-  vehicle: "car", passenger: "user_icon", journey: "roadmap", fare: "coin", airport: "rocket",
+  board: "upload", delay: "clock", rent: "coin", overtake: "shift_arrow",
+  passenger: "user_icon", journey: "roadmap", fare: "coin", airport: "rocket",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
