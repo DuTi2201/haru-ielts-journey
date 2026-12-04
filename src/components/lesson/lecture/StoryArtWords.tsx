@@ -1246,5 +1246,9 @@ export const WORD_PICTURE: Record<string, string> = {
   accomplishment: "star", restriction: "lock_key", tackle: "wrench", coexistence: "same_houses", specify: "checklist", align: "ruler",
   amplify: "signal", steer: "roadmap", autonomy: "user_icon", sacrifice: "scales", "take for granted": "drop", "far-fetched": "qmark",
   input: "discuss", deprive: "trash", "set aside": "backup_box", "self-interest": "coin",
+  // Week 3 Day 7: Working at Milo's Restaurants
+  provide: "basket", vacancy: "board", reputation: "star", requirement: "checklist", reference: "doc", employee: "user_icon",
+  demanding: "battery", supervisor: "magnifier", responsibility: "shield", portion: "cup", procedure: "roadmap", stock: "backup_box",
+  delivery: "car", straightforward: "ruler",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
