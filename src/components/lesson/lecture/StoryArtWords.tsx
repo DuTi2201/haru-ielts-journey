@@ -1256,5 +1256,8 @@ export const WORD_PICTURE: Record<string, string> = {
   // Week 4 Day 2: the (roads and harbours)
   park: "car", brake: "crash", queue: "checklist", transport: "backup_box", navigate: "roadmap",
   ferry: "anchor", platform: "ruler", motorway: "roadmap", port: "anchor", coast: "drop",
+  // Week 4 Day 3: no article (traffic and the environment)
+  traffic: "car", luggage: "backup_box", fuel: "drop", congestion: "crash", petrol: "drop",
+  cycle: "runner", emit: "cloud_down", pollute: "leaf_decay", invest: "coin", reduce: "trend",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
