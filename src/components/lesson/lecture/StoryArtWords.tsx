@@ -1262,5 +1262,9 @@ export const WORD_PICTURE: Record<string, string> = {
   // Week 4 Day 4: countable and uncountable nouns (transport policy)
   infrastructure: "roadmap", accommodation: "same_houses", freight: "backup_box", equipment: "wrench", safety: "shield",
   regulate: "scales", curb: "lock_key", restrict: "lock_key", upgrade: "trend",
+  // Week 4 Day 5: movement and transport (accelerate and commute already have a picture)
+  grab: "bolt", creep: "privacy_eye", stride: "runner", slip: "crash", wander: "roadmap",
+  approach: "shift_arrow", ascend: "trend", descend: "cloud_down",
+  destination: "suitcase", route: "roadmap", migrate: "butterfly", legroom: "ruler", pedestrian: "runner", cargo: "anchor",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
