@@ -1259,5 +1259,8 @@ export const WORD_PICTURE: Record<string, string> = {
   // Week 4 Day 3: no article (traffic and the environment)
   traffic: "car", luggage: "backup_box", fuel: "drop", congestion: "crash", petrol: "drop",
   cycle: "runner", emit: "cloud_down", pollute: "leaf_decay", invest: "coin", reduce: "trend",
+  // Week 4 Day 4: countable and uncountable nouns (transport policy)
+  infrastructure: "roadmap", accommodation: "same_houses", freight: "backup_box", equipment: "wrench", safety: "shield",
+  regulate: "scales", curb: "lock_key", restrict: "lock_key", upgrade: "trend",
   "take into consideration": "scales", "strike a balance": "scales", "cross your mind": "thought", "figure out": "magnifier", "come up with": "bulb",
 };
